@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(188, 211, 231);
+    font-family: 'poppins';
+    position: relative;
+    color: white;
+}
+
+.profile-card {
+    width: 250px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #1e272e;
+    border-radius: 10px;
+    box-shadow: 15px 35px 25px rgba(0, 0, 0, 0.5),
+        -10px -20px 20px rgba(0, 0, 0, 0.5);
+}
+
+.profile-content {
+    display: flex;
+    text-align: center;
+    padding-inline: 20px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    background-color: #aaa;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 1px solid #1da1f2;
+}
+
+.profile-image img {
+    max-width: 150%;
+    transition: 0.5s ease;
+    cursor: pointer;
+    margin-left: -29px;
+}
+
+.profile-image img:hover {
+    transform: scale(1.1);
+}
+
+.profile-name {
+    margin-top: 10px;
+    font-size: 24px;
+    color: rgb(55, 151, 240);
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.prfile-description {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.social-icons li {
+    display: inline-block;
+}
+
+.social-icons a {
+    margin: 10px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3 ease;
+    color: var(--color);
+}
+
+.social-icons a:hover {
+    background: var(--color);
+    color: #010101;
+    box-shadow: 0 0 5px var(--color),
+        0 0 25px var(--color),
+        0 0 50px var(--color),
+        0 0 75px var(--color);
+}
